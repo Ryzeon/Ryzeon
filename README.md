@@ -17,7 +17,7 @@
 ## 👨‍💻 About Me
 
 - 🌱 I'm a fullstack developer looking for job opportunities
-- 👯 Currently studying Software Engineering at the UPC (3rd year)
+- 👯 Bachelor in Software Engineering
 - 💼 Passionate about building scalable applications and learning new technologies
 - 📫 How to reach me: **dev@ryzeon.me**
 
